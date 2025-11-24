@@ -1,0 +1,2 @@
+# server
+minecraft24h
